@@ -1,0 +1,10 @@
+{
+  "name": "bnb-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Assistente WhatsApp per Il Serafino Holiday Suites",
+  "main": "index.js",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0"
+  },
+  "license": "UNLICENSED"
+}
